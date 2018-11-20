@@ -1,0 +1,28 @@
+This part describes the hardware componets and how to put them together to the whole system.
+
+**Airflow**
+Use the following schematics to put everything togehter. You can use the system with 3.3 volt or with 5 volt. 5 volt would be better for the operational amplifier. Just put the wire on the 3.3 or 5volt pin of the arduino.
+
+![](https://user-images.githubusercontent.com/34189957/48801138-e22fb280-ed0b-11e8-8f5b-35375d50188a.jpg)
+
+The circuit is built with a breadboard which is glued to the under plate of the case. 
+
+![](https://user-images.githubusercontent.com/34189957/48801184-fffd1780-ed0b-11e8-8487-e04a12efb1f1.jpg)
+
+The system rests on the back of the participant. Therefore a backpack was tailored. 
+![](https://user-images.githubusercontent.com/34189957/40443087-7d09ef58-5ec5-11e8-9023-0bb82e8de03d.jpg)
+![](https://user-images.githubusercontent.com/34189957/40443675-63923632-5ec7-11e8-952d-c8133a86d989.jpg)
+
+The respiration is measured with  NTC's for each nostril and one for the mouth. One end of all three NTC's is connected with the power wire and the other end has it's own wire to get the data separated for eath nostril and the mouth in three columns in the csv. 
+The NTC's sit in a 3D printed case (shiny green in the following picture) wich allows to change the thermistors if they are broken and also change their position for adapting to different nose types.
+
+**Pulse** 
+
+To use the pulse sensor just connect ground and 
+
+This picture shows you the whole System:
+![](https://user-images.githubusercontent.com/34189957/43101942-077ad25e-8eca-11e8-9b63-06e9aff1651f.jpg)
+
+**Button:**
+
+If you push the button you will hear a tone from the beeper. Simultaneously in the column anterior the sensor data you will get a "-1". This is useful if you want to synchronize audio and video files made with different equipment.
