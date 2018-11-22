@@ -1,21 +1,21 @@
 This list shows you the components you have to have in stock before starting with the project:
 
 **Airflow**
-* Arduino Uno
-* bread board
-* beeper
-* button
-* LM324N
-* 1 resistor 330 Ohm
-* 3 Resistor 50 kOhm
-* lots of wires of different lenght
-* Low profile Perspex Case for Arduino Uno
-* 3D printed case for NTCs
-* connectors for NTCs 
+* 1x Arduino Uno
+* 1x bread board
+* 1x beeper
+* 1x button
+* 1x LM324N
+* 1x resistor 330 Ohm
+* 3x resistor 50 kOhm
+* 1x low profile Perspex Case for Arduino Uno
+* 1x 3D printed case for NTCs
+* connectors for NTCs
+* lots of wires of different lenght 
 
 **Pulse Sensor**
 * pulssensor
-* tree long wires female-male
+* three long wires female-male
 
 **Rhythm Taping Pad**
 * 1 FSR
