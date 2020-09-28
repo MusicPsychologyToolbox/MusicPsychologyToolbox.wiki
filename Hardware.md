@@ -3,7 +3,7 @@ This part describes the hardware componets and how to put them together to the w
 **Airflow**
 Use the following schematics to put everything togehter. You can use the system with 3.3 volt or with 5 volt. 5 volt would be better for the operational amplifier. Just put the wire on the 3.3 or 5volt pin of the arduino.
 
-<img src= https://user-images.githubusercontent.com/34189957/48801138-e22fb280-ed0b-11e8-8f5b-35375d50188a.jpg width="250" height="250">
+<img src= https://user-images.githubusercontent.com/34189957/48801138-e22fb280-ed0b-11e8-8f5b-35375d50188a.jpg width="350" height="300">
 
 The circuit is built with a breadboard which is glued to the under plate of the case. 
 
