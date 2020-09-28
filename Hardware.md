@@ -7,11 +7,11 @@ Use the following schematics to put everything togehter. You can use the system 
 
 The circuit is built with a breadboard which is glued to the under plate of the case. 
 
-<img src = https://user-images.githubusercontent.com/34189957/48801184-fffd1780-ed0b-11e8-8487-e04a12efb1f1.jpg width="470" height="400">
+<img src = https://user-images.githubusercontent.com/34189957/48801184-fffd1780-ed0b-11e8-8487-e04a12efb1f1.jpg width="470" height="300">
 
 The system rests on the back of the participant. Therefore a backpack was tailored. 
-<img src = https://user-images.githubusercontent.com/34189957/40443087-7d09ef58-5ec5-11e8-9023-0bb82e8de03d.jpg width="470" height="400">
-<img src = https://user-images.githubusercontent.com/34189957/40443675-63923632-5ec7-11e8-952d-c8133a86d989.jpg width="470" height="400">
+<img src = https://user-images.githubusercontent.com/34189957/40443087-7d09ef58-5ec5-11e8-9023-0bb82e8de03d.jpg width="470" height="600">
+<img src = https://user-images.githubusercontent.com/34189957/40443675-63923632-5ec7-11e8-952d-c8133a86d989.jpg width="470" height="600">
 
 The respiration is measured with  NTC's for each nostril and one for the mouth. One end of all three NTC's is connected with the power wire and the other end has it's own wire to get the data separated for eath nostril and the mouth in three columns in the csv. 
 The NTC's sit in a 3D printed case (shiny green in the following picture) wich allows to change the thermistors if they are broken and also change their position for adapting to different nose types.
