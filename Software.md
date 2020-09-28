@@ -1,6 +1,8 @@
 The project consists of two software components:
 1. Sketch for the Arduino-board (see different versions for different purposes)
-1. Python script for recording the data as csv-files via Raspberry Pi
+2. Data recording
+1. Python script for recording the data as csv-files via Raspberry Pi* 
+1. mpt-chart for live view and data recording* 
 
 **Arduino Sketch:**
 The scetch mtp-basic.ino records airflow and the pulse curve with the pulse sensor which you can use to detect heart beat or heart rate variability.
