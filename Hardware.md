@@ -23,6 +23,7 @@ The NTC's sit in a 3D printed case (shiny green in the following picture) wich a
 To use the pulse sensor just connect the three wires as explained at the pulse sensor website.
 
 This picture shows you the whole System:
+
 <img src = https://user-images.githubusercontent.com/34189957/43101942-077ad25e-8eca-11e8-9b63-06e9aff1651f.jpg width="470" height="340">
 
 **Button:**
