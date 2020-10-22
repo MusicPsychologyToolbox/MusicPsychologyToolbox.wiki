@@ -16,7 +16,7 @@ The system rests on the participant's back. Therefore a backpack was made, but i
 <img src = https://user-images.githubusercontent.com/34189957/40443675-63923632-5ec7-11e8-952d-c8133a86d989.jpg width="470" height="600">
 
 The respiration is measured with  NTC's for each nostril and one for the mouth. One end of all three NTC's is connected with the power wire and the other end has it's own wire to get the data separated for eath nostril and the mouth in three columns in the csv. 
-The NTC's sit in a 3D printed case (shiny green in the following picture) wich allows to change the thermistors if they are broken and also change their position for adapting to different nose types. The nose sensor consists of four rows of single row female headers that are soldered to the wires accordingly. You can also use it without the 3D printed case and connect the rows of connectors with a shrinking tube. 
+The NTC's sit in a 3D printed case (shiny green in the following picture) wich allows to change the thermistors if they are broken and also change their position for adapting to different nose types (Donwload file: Airflow_Nose_Case.FCStd). The nose sensor consists of four rows of single row female headers that are soldered to the wires accordingly.  You can also use it without the 3D printed case and connect the rows of connectors with a shrinking tube. 
 
 **Pulse** 
 
