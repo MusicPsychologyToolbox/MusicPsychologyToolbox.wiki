@@ -14,7 +14,7 @@ This list shows you the components you have to have in stock before starting wit
 **Airflow sensor**
 * 1x 3D printed case for NTCs or shrink tubing
 * 4x Single Row Female Header 2,54mm, Height 4.0mm to connect the NTCs
-* 3x NTC-0,2 22K NTC-Widerstand, 0,2W, 22 K-Ohm [(Please check data sheet.)](https://github.com/MusicPsychologyToolbox/MusicPsychologyToolbox/issues/1#issuecomment-753513190)
+* 3x NTC-0,2 22K NTC-Widerstand, 0,2W, 22 K-Ohm [(Please check data sheet)](https://github.com/MusicPsychologyToolbox/MusicPsychologyToolbox/issues/1#issuecomment-753513190)
 * 4x long wire to connect the nose sensor to the breadboard
 (* soldering set)
 
